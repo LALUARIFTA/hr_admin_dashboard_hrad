@@ -1,6 +1,6 @@
 # hrad. — Interactive HR Admin Dashboard Template
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 A free, open-source **HR Admin Dashboard template** built with vanilla JavaScript + Tailwind CSS. Neumorphic design, animated KPI rings, spline & bar charts, uniform scroll frame, and a fully configurable menu system.
 
