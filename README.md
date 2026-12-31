@@ -4,7 +4,9 @@ A free, open-source **HR Admin Dashboard template** built with vanilla JavaScrip
 
 > **Zero build step.** Clone, open `index.html`, done. Perfect for HR admin panels, internal tools, or as a starter for your own dashboard projects.
 
-![Preview Dashboard](assets/img/preview.jpg)
+**[Open the hrad. live demo](https://laluarifta.github.io/hr_admin_dashboard_hrad/)** — try the **Employees Directory** with sample employee records.
+
+[![Preview Dashboard](assets/img/preview.jpg)](https://laluarifta.github.io/hr_admin_dashboard_hrad/)
 
 ## ✨ Features
 
