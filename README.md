@@ -24,17 +24,19 @@ A free, open-source **HR Admin Dashboard template** built with vanilla JavaScrip
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/hr_admin_dashboard_hrad.git
+git clone https://github.com/LALUARIFTA/hr_admin_dashboard_hrad.git
 cd hr_admin_dashboard_hrad
 ```
 
 Then just open `index.html` in your browser. No `npm install`, no bundler.
 
-Or serve it locally (recommended so the CDN loads consistently):
+To run the dashboard over HTTP with Python 3 instead:
 
 ```bash
-npx serve .        # or: python -m http.server 8080
+python -m http.server 8080 --bind 127.0.0.1
 ```
+
+Open <http://127.0.0.1:8080/> and choose **Employees Directory** in the sidebar to explore the sample records. The page loads Tailwind CSS from a CDN, so you still need an internet connection. If you plan to publish changes, clone your own fork instead of the URL above.
 
 ## 📁 Project Structure
 
